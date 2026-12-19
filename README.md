@@ -7,7 +7,7 @@ const http = require('http');
 const { WebSocketServer } = require('ws');
 
 const PORT = process.env.PORT || 8080;
-const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || ''; // 예: https://내도메인.com (비우면 모든 출처 허용)
+const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || ''; //
 
 const PRIVATE = '비공개';
 const SWITCH = '스위치';
