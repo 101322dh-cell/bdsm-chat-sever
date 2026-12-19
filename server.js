@@ -67,4 +67,6 @@ function compatible(a, b) {
   const aTraits = [...a.dom, ...a.sub];
   const bTraits = [...b.dom, ...b.sub];
   return traitsFit(aWant, bTraits) && traitsFit(bWant, aTraits);
-}
+}server.listen(PORT, () => {
+  console.log(`익명 매칭 서버 실행 중: 포트 ${PORT}`);
+});setInterval(
